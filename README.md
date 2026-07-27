@@ -33,7 +33,7 @@
     <p style="margin: 8px 0; font-size: 14px; line-height: 1.6;">
       • Участвую в опенсорс-проектах по 1С<br/>
       • Люблю решать сложные технические задачи<br/>
-      • В свободное время играю в <a href="https://www.chess.com/member/thenabiulla" target="_blank" rel="noopener">Шахматы♚</a> и <a href="https://www.leagueofgraphs.com/summoner/ru/Nabiulla-RU1" target="_blank" rel="noopener">League of Legends🎮</a>
+      • В свободное время играю в <a href="https://www.pleasedontblockchess.com/member/thenabiulla" target="_blank" rel="noopener">Шахматы♚</a> и <a href="https://www.leagueofgraphs.com/summoner/ru/Nabiulla-RU1" target="_blank" rel="noopener">League of Legends🎮</a>
     </p>
   </div>
 
