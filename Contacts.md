@@ -14,24 +14,15 @@
 
 ---
 
-### 📞 Прямая связь / Direct Contact
+### 📞 Прямая связь и профили / Direct Contact & Profiles
 <div align="center">
-  <table>
-    <tr>
-      <td align="center" width="33%">
-        <b>✉️ Email</b><br>
-        <a href="mailto:snm.supreme@yandex.ru">snm.supreme@yandex.ru</a>
-      </td>
-      <td align="center" width="33%">
-        <b>💬 Telegram</b><br>
-        <a href="https://t.me/grokking_1c" target="_blank">Открытый чат / Open Chat</a>
-      </td>
-      <td align="center" width="33%">
-        <b>🌐 Max</b><br>
-        <a href="https://max.ru/join/zXC-KwzTTnPf4s6FXZjvCHvbA7IUYFZ1b2DV2xUgFrs" target="_blank">Присоединиться / Join</a>
-      </td>
-    </tr>
-  </table>
+
+  ✉️ **Email:** [snm.supreme@yandex.ru](mailto:snm.supreme@yandex.ru)  
+  💼 **LinkedIn:** [linkedin.com/in/thenabiulla](https://www.linkedin.com/in/thenabiulla)  
+  📄 **HH.ru (Резюме / Resume):** [hh.ru/resume/f535e4b3ff08e88f6b0039ed1f68774a4c6f6e](https://hh.ru/resume/f535e4b3ff08e88f6b0039ed1f68774a4c6f6e)  
+  📘 **Facebook:** [facebook.com/profile.php?id=61597575751943](https://www.facebook.com/profile.php?id=61597575751943)  
+  📸 **Instagram:** [instagram.com/salavatovnabiulla](https://www.instagram.com/salavatovnabiulla)
+
 </div>
 
 ---
@@ -62,11 +53,10 @@
 
 ---
 
-### 🔗 Другие ссылки / Other Links
+### 🔗 Другие интересы / Other Interests
 <div align="center">
   <p>
     ♟️ <a href="https://www.pleasedontblockchess.com/member/thenabiulla" target="_blank">Шахматы / Chess</a> &nbsp;|&nbsp; 
-    🎮 <a href="https://www.leagueofgraphs.com/summoner/ru/Nabiulla-RU1" target="_blank">League of Legends</a> &nbsp;|&nbsp; 
-    💻 <a href="https://github.com/SalavatovNabiulla" target="_blank">Мой GitHub / My GitHub</a>
+    🎮 <a href="https://www.leagueofgraphs.com/summoner/ru/Nabiulla-RU1" target="_blank">League of Legends</a>
   </p>
 </div>
