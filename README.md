@@ -18,6 +18,17 @@
 
 ---
 
+### 💼 Фриланс и заказы / Freelance & Contracts
+<div align="center">
+  <a href="./Freelance.md">
+    <img src="https://img.shields.io/badge/🚀_Смотреть_профили_и_услуги_/_View_profiles_and_services-2ea44f?style=for-the-badge" alt="Freelance"/>
+  </a>
+  <br>
+  <sup>Мои профили на Kwork и 1clancer, а также прямые контакты / My profiles on Kwork and 1clancer, plus direct contacts</sup>
+</div>
+
+---
+
 ### 🛠 Технологический стек / Tech Stack
 
 **🇷🇺 1С:Предприятие**
