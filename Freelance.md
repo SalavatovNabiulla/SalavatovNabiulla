@@ -25,11 +25,18 @@
 
 <div align="center">
   <br>
-  <h3>📬 Предпочитаете прямую связь? / Prefer direct contact?</h3>
-  <p>✉️ <b>Email:</b> <a href="mailto:snm.supreme@yandex.ru">snm.supreme@yandex.ru</a></p>
-  <p>💬 <b>Telegram / Max:</b> Ссылки на открытые чаты есть на <a href="./README.md">главной странице профиля</a>.<br>
-  <i>Links to open chats are available on the <a href="./README.md">main profile page</a>.</i></p>
-  
+  <h3>📞 Предпочитаете прямую связь? / Prefer direct contact?</h3>
+  <p>
+    Все мои контактные данные (Email, LinkedIn, Telegram, Max) собраны на отдельной странице.<br>
+    <i>All my contact details (Email, LinkedIn, Telegram, Max) are gathered on a dedicated page.</i>
+  </p>
   <br>
+  
+  <!-- Link to Contacts -->
+  <a href="./Contacts.md">
+    <img src="https://img.shields.io/badge/📬_Открыть_контакты_/_Open_Contacts-0088cc?style=for-the-badge" alt="Open Contacts"/>
+  </a>
+  
+  <br><br>
   <p><i>✨ Обращайтесь, буду рад сотрудничеству! / Feel free to reach out, I'd be glad to collaborate!</i></p>
 </div>
