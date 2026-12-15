@@ -1,6 +1,6 @@
 <div align="center">
   <h1>👋 Привет, я Набиюлла / Hi, I'm Nabiulla</h1>
-  <p><b>Software Developer</b> | 5+ лет коммерческой разработки / 5+ years of commercial development</p>
+  <p><b>Software Developer</b> | 8 лет опыта в IT / 8 years in IT</p>
   <p>
     <i>Специализируюсь на автоматизации бизнес-процессов и финансовых систем: от небольших доработок до построения полноценных систем с нуля.</i><br>
     <i>Specializing in business process automation and financial systems: from minor tweaks to building complete systems from scratch.</i>
@@ -38,16 +38,18 @@
 
 ### 🛠 Технологический стек / Tech Stack
 
-**🇷🇺 1С:Предприятие**
-- 💻 **Конфигурации:** УТ, ЗУП, БП, КА, ERP и др.
-- ⚙️ **Разработка:** БСП, управляемые и обычные формы, запросы, СКД, оптимизация производительности.
-- 🔗 **Интеграции:** HTTP/REST/JSON, обмен данными.
-- 🗄️ **СУБД и инструменты:** PostgreSQL, MS SQL, Git для 1С.
+**🇷🇺 1С:Предприятие (Advanced)**
+- 💻 **Конфигурации:** УТ (10.3, 11), БП 3, ЗУП, УПП, УНФ, Розница, ERP, КА.
+- ⚙️ **Разработка:** БСП, управляемые/обычные формы, запросы, СКД, макеты, расширения, оптимизация производительности.
+- 🔗 **Интеграции:** HTTP/REST/JSON сервисы, обмен данными, интеграции с Bitrix24, WhatsApp API, Telegram Bot API.
+- 📱 **Мобильность и оборудование:** Mobile Smarts (Cleverence), ТСД, ККТ, мобильные принтеры.
+- 🗄️ **Администрирование:** PostgreSQL, MS SQL, обновление конфигураций, управление правами, СЛК 2/3.
 
-**🐍 Python**
-- 💻 **Направление / Focus:** Автоматизация, скрипты, интеграции, парсинг / Automation, scripting, integrations, parsing.
-- ⚙️ **Технологии / Tech:** Core, asyncio, requests/httpx, работа с БД (psycopg2, SQLAlchemy).
-- 🛠️ **Инструменты / Tools:** Git, Docker, Linux/Bash, REST API (FastAPI/Flask).
+**🌐 Fullstack & Automation**
+- 💻 **Языки / Languages:** Python, Kotlin, JavaScript, TypeScript, Bash.
+- ⚙️ **Технологии / Tech:** React, HTML/CSS, Android SDK, REST API, MVVM/MVC, парсинг, автоматизация.
+- 🛠️ **Инфраструктура / Infra:** Windows/Linux серверы, Apache, IIS, VDS, Git, проектирование систем, декомпозиция задач.
+- 👥 **Management:** Управление командой разработки, проектный менеджмент, взаимодействие с заказчиками.
 
 ---
 
