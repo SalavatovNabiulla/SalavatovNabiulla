@@ -7,7 +7,6 @@
   </p>
   <br>
   
-  <!-- Language Switcher -->
   <a href="./README_RU.md">
     <img src="https://img.shields.io/badge/📖_Подробнее_(RU)-red?style=for-the-badge" alt="Read in Russian"/>
   </a>
