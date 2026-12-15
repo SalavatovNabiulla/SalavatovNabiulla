@@ -19,7 +19,9 @@
   
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thenabiulla)
   
-  [![HH.ru](https://img.shields.io/badge/HH.ru-Red?style=for-the-badge&logo=github&logoColor=white)](https://hh.ru/resume/f535e4b3ff08e88f6b0039ed1f68774a4c6f6e)
+  [![HH.ru](https://img.shields.io/badge/HH.ru-D6001C?style=for-the-badge&logo=github&logoColor=white)](https://hh.ru/resume/f535e4b3ff08e88f6b0039ed1f68774a4c6f6e)
+  
+  [![VK](https://img.shields.io/badge/VK-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.ru/thenabiulla)
   
   [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61597575751943)
   
