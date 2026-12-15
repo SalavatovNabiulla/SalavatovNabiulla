@@ -21,10 +21,21 @@
 ### 💼 Фриланс и заказы / Freelance & Contracts
 <div align="center">
   <a href="./Freelance.md">
-    <img src="https://img.shields.io/badge/🚀_Смотреть_профили_и_услуги_/_View_profiles_and_services-2ea44f?style=for-the-badge" alt="Freelance"/>
+    <img src="https://img.shields.io/badge/🚀_Профили_и_услуги_/_Profiles_and_services-2ea44f?style=for-the-badge" alt="Freelance"/>
   </a>
   <br>
-  <sup>Мои профили на Kwork и 1clancer, а также прямые контакты / My profiles on Kwork and 1clancer, plus direct contacts</sup>
+  <sup>Kwork, 1clancer и прямые контакты / Kwork, 1clancer and direct contacts</sup>
+</div>
+
+---
+
+### 📬 Контакты и Сообщество / Contacts & Community
+<div align="center">
+  <a href="./Contacts.md">
+    <img src="https://img.shields.io/badge/💬_Связаться_и_чаты_/_Contact_and_chats-0088cc?style=for-the-badge" alt="Contacts"/>
+  </a>
+  <br>
+  <sup>Email, Telegram, Max и открытые чаты по 1С / Email, Telegram, Max and open 1C chats</sup>
 </div>
 
 ---
@@ -63,29 +74,4 @@
       </td>
     </tr>
   </table> 
-
-  <br><br>
-  <h3>💬 Сообщество / Community</h3>
-  <p>Вступайте в открытый чат по 1С-разработке! Общаемся, делимся опытом и полезными материалами.</p>
-  <p><i>Join our open 1C Dev Chat! We share thoughts, code, and useful materials.</i></p>
-  
-  <table align="center">
-    <tr>
-      <td align="center" valign="top" style="padding: 0 12px;">
-        <a href="https://t.me/grokking_1c" target="_blank" rel="noopener">
-          <img src="telegram_logo.png" width="64" height="64" alt="Telegram" style="display: block;"/>
-        </a>
-        <h4 style="font-size: 14px; margin-top: 8px;">Telegram</h4>
-      </td>
-      <td align="center" valign="top" style="padding: 0 12px;">
-        <a href="https://max.ru/join/zXC-KwzTTnPf4s6FXZjvCHvbA7IUYFZ1b2DV2xUgFrs" target="_blank" rel="noopener">
-          <img src="max_logo.png" width="64" height="64" alt="Max" style="display: block;"/>
-        </a>
-        <h4 style="font-size: 14px; margin-top: 8px;">Max</h4>
-      </td>
-    </tr>
-  </table> 
-  <br>
-  <b><i>Общаемся, делимся мыслями, разработками и полезными материалами!</i></b><br>
-  <i>We communicate, share thoughts, developments, and useful materials!</i>
 </div>
