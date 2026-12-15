@@ -23,8 +23,6 @@
   <a href="./Freelance.md">
     <img src="https://img.shields.io/badge/🚀_Профили_и_услуги_/_Profiles_and_services-2ea44f?style=for-the-badge" alt="Freelance"/>
   </a>
-  <br>
-  <sup>Kwork, 1clancer и прямые контакты / Kwork, 1clancer and direct contacts</sup>
 </div>
 
 ---
@@ -34,8 +32,6 @@
   <a href="./Contacts.md">
     <img src="https://img.shields.io/badge/💬_Связаться_и_чаты_/_Contact_and_chats-0088cc?style=for-the-badge" alt="Contacts"/>
   </a>
-  <br>
-  <sup>Email, Telegram, Max и открытые чаты по 1С / Email, Telegram, Max and open 1C chats</sup>
 </div>
 
 ---
