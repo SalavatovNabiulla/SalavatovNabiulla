@@ -16,8 +16,6 @@
   </a>
 </div>
 
----
-
 ### 🛠 Технологический стек / Tech Stack
 - 💻 **1C Platform / 1С:Предприятие 8.3**: УТ, ЗУП, БП, КА, ERP и др. / UT, ZUP, BP, KA, ERP, etc.
 - ⚙️ **Development / Разработка**: БСП, управляемые и обычные формы, запросы, СКД, оптимизация производительности / Standard Subsystems Library (BSP), managed/ordinary forms, queries, ACS, performance optimization.
