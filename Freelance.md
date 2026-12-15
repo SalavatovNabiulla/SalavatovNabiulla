@@ -16,13 +16,33 @@
 
 ### 🌐 Мои профили на фриланс-площадках / My Freelance Profiles
 
-| Платформа / Platform | Описание / Description | Ссылка / Link |
-| :--- | :--- | :---: |
-| **Kwork** | Магазин фриланс-услуг. Готовые решения и индивидуальные заказы.<br><i>Freelance services marketplace. Ready-made solutions and custom orders.</i> | [🔗 Перейти / Visit](https://kwork.ru/user/nabiulla1c) |
-| **1clancer** | Специализированная биржа для 1С-разработчиков.<br><i>Specialized freelance platform for 1C developers.</i> | [🔗 Перейти / Visit](https://1clancer.ru/user.info/userId=90734) |
-| **Freelancer.com** | Крупнейшая международная биржа фриланса.<br><i>Largest international freelance marketplace.</i> | [🔗 Перейти / Visit](https://www.freelancer.com/u/NabiullaS) |
-| **Fiverr** | Платформа для заказа конкретных услуг (гигов) по автоматизации и разработке.<br><i>Platform for ordering specific automation and development gigs.</i> | [🔗 Перейти / Visit](https://www.fiverr.com/sellers/thenabiulla/edit) |
-| **Guru** | Профессиональная сеть для долгосрочных проектов и найма разработчиков.<br><i>Professional network for long-term projects and hiring developers.</i> | [🔗 Перейти / Visit](https://www.guru.com/freelancers/salavatov-nabiulla) |
+<div align="center">
+
+  <a href="https://kwork.ru/user/nabiulla1c" target="_blank">
+    <img src="https://img.shields.io/badge/Kwork-00BFA5?style=for-the-badge&logo=star&logoColor=white" alt="Kwork"/>
+  </a>
+  <br><br>
+  
+  <a href="https://1clancer.ru/user.info/userId=90734" target="_blank">
+    <img src="https://img.shields.io/badge/1clancer-FF5722?style=for-the-badge&logo=code&logoColor=white" alt="1clancer"/>
+  </a>
+  <br><br>
+
+  <a href="https://www.freelancer.com/u/NabiullaS" target="_blank">
+    <img src="https://img.shields.io/badge/Freelancer.com-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white" alt="Freelancer.com"/>
+  </a>
+  <br><br>
+
+  <a href="https://www.fiverr.com/thenabiulla" target="_blank">
+    <img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/>
+  </a>
+  <br><br>
+
+  <a href="https://www.guru.com/freelancers/salavatov-nabiulla" target="_blank">
+    <img src="https://img.shields.io/badge/Guru-4B53BC?style=for-the-badge&logo=briefcase&logoColor=white" alt="Guru"/>
+  </a>
+
+</div>
 
 ---
 
