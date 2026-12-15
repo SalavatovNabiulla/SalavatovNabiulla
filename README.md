@@ -1,15 +1,9 @@
-<details>
-<summary><h3>🇬🇧 English Version (Click to expand)</h3></summary>
+<div align="center">
+  <a href="#english">🇬🇧 English</a> | <a href="#russian">🇷🇺 Русский</a>
+</div>
 
-### 👋 Hi, I'm a Freelance Software Developer!
-[Put all your English content here]
+<a id="english"></a>
+### English Content Here...
 
-</details>
-
-<details open>
-<summary><h3>🇷🇺 Русская версия (Нажмите, чтобы раскрыть)</h3></summary>
-
-### 👋 Привет! Я фрилансер-разработчик!
-[Put all your Russian content here]
-
-</details>
+<a id="russian"></a>
+### Русский контент здесь...
