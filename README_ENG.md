@@ -30,6 +30,4 @@ My approach to work: "Listen and understand." I prefer to deeply analyze busines
 <div align="center">
   <br>
   <p><i>💡 My full tech stack and contact information are available on the <a href="./README.md">main profile page</a>.</i></p>
-  <br>
-  <a href="./README.md">⬅️ Back to Main Page</a>
 </div>
