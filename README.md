@@ -7,6 +7,7 @@
   </p>
   <br>
   
+  <!-- Language Switcher -->
   <a href="./README_RU.md">
     <img src="https://img.shields.io/badge/📖_Подробнее_(RU)-red?style=for-the-badge" alt="Read in Russian"/>
   </a>
@@ -15,11 +16,20 @@
   </a>
 </div>
 
+---
+
 ### 🛠 Технологический стек / Tech Stack
-- 💻 **1C Platform / 1С:Предприятие 8.3**: УТ, ЗУП, БП, КА, ERP и др. / UT, ZUP, BP, KA, ERP, etc.
-- ⚙️ **Development / Разработка**: БСП, управляемые и обычные формы, запросы, СКД, оптимизация производительности / Standard Subsystems Library (BSP), managed/ordinary forms, queries, ACS, performance optimization.
-- 🔗 **Integrations / Интеграции**: HTTP/REST/JSON, обмен данными между системами / Cross-system data exchange.
-- 🗄️ **Tools & DB / Инструменты**: Git для 1С, PostgreSQL, MS SQL.
+
+**🇷🇺 1С:Предприятие**
+- 💻 **Конфигурации:** УТ, ЗУП, БП, КА, ERP и др.
+- ⚙️ **Разработка:** БСП, управляемые и обычные формы, запросы, СКД, оптимизация производительности.
+- 🔗 **Интеграции:** HTTP/REST/JSON, обмен данными.
+- 🗄️ **СУБД и инструменты:** PostgreSQL, MS SQL, Git для 1С.
+
+**🐍 Python**
+- 💻 **Направление / Focus:** Автоматизация, скрипты, интеграции, парсинг / Automation, scripting, integrations, parsing.
+- ⚙️ **Технологии / Tech:** Core, asyncio, requests/httpx, работа с БД (psycopg2, SQLAlchemy).
+- 🛠️ **Инструменты / Tools:** Git, Docker, Linux/Bash, REST API (FastAPI/Flask).
 
 ---
 
