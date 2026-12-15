@@ -20,6 +20,9 @@
 | :--- | :--- | :---: |
 | **Kwork** | Магазин фриланс-услуг. Готовые решения и индивидуальные заказы.<br><i>Freelance services marketplace. Ready-made solutions and custom orders.</i> | [🔗 Перейти / Visit](https://kwork.ru/user/nabiulla1c) |
 | **1clancer** | Специализированная биржа для 1С-разработчиков.<br><i>Specialized freelance platform for 1C developers.</i> | [🔗 Перейти / Visit](https://1clancer.ru/user.info/userId=90734) |
+| **Freelancer.com** | Крупнейшая международная биржа фриланса.<br><i>Largest international freelance marketplace.</i> | [🔗 Перейти / Visit](https://www.freelancer.com/u/NabiullaS) |
+| **Fiverr** | Платформа для заказа конкретных услуг (гигов) по автоматизации и разработке.<br><i>Platform for ordering specific automation and development gigs.</i> | [🔗 Перейти / Visit](https://www.fiverr.com/sellers/thenabiulla/edit) |
+| **Guru** | Профессиональная сеть для долгосрочных проектов и найма разработчиков.<br><i>Professional network for long-term projects and hiring developers.</i> | [🔗 Перейти / Visit](https://www.guru.com/freelancers/salavatov-nabiulla) |
 
 ---
 
