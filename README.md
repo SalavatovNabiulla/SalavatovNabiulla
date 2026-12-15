@@ -5,7 +5,7 @@
   <p><i>Создаю эффективные решения для автоматизации бизнеса: от небольших доработок до сложных интеграций.</i></p>
   <br>
 
-  [![ru](https://img.shields.io/badge/lang-ru-red.svg)](README_RU.md)) 
+  [![ru](https://img.shields.io/badge/lang-ru-red.svg)](README_RU.md) 
   [![eng](https://img.shields.io/badge/lang-eng-green.svg)](README_ENG.md)
   
 </div>
