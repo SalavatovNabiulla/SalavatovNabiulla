@@ -1,59 +1,93 @@
 <div align="center">
-
-  [![ru](https://img.shields.io/badge/lang-ru-red.svg)](./README.ru.md)
-  [![en](https://img.shields.io/badge/lang-en-blue.svg)](./README.en.md)
-
-  <br>
-  <h1>👋 Привет, я Набиюлла / Hi, I'm Nabiulla</h1>
-  <p><b>1C Developer</b> | 5+ лет коммерческой разработки | 2 года системного администрирования</p>
-  <p><i>Создаю эффективные решения для автоматизации бизнеса: от небольших доработок до сложных интеграций.</i></p>
+  <h3>👨‍💻 Обо мне</h3>
   
-  <br>
-  
-  📄 **[Читать полную информацию обо мне (RU)](./README.ru.md)** | 📄 **[Read full info about me (EN)](./README.en.md)**
+  <p style="max-width: 650px; line-height: 1.7; font-size: 15px; margin: 16px 0;">
+    Я <b>Набиюлла</b> — 1С-разработчик с 2-х летним опытом в системном администрировании и 5 летним опытом коммерческой 1С разработки (по настоящее время).<br/>
+    Создаю эффективные решения для автоматизации бизнеса, от небольших доработок до сложных интеграций.
+  </p>
 
+  <!-- Навыки -->
+  <div style="margin: 20px 0; text-align: left; max-width: 500px; display: inline-block;">
+    <h4 style="margin: 0 0 12px; text-align: center; font-size: 16px;">🛠 Навыки</h4>
+    <ul style="list-style: none; padding: 0; margin: 0; font-size: 14px; line-height: 1.8;">
+      <li style="padding-left: 16px; border-left: 3px solid #2563eb; margin: 8px 0;">1С:Предприятие 8.3 (УТ, ЗУП, БП, КА, ERP и др.)</li>
+      <li style="padding-left: 16px; border-left: 3px solid #2563eb; margin: 8px 0;">Библиотека стандартных подсистем (БСП)</li>
+      <li style="padding-left: 16px; border-left: 3px solid #2563eb; margin: 8px 0;">Управляемые и обычные формы</li>
+      <li style="padding-left: 16px; border-left: 3px solid #2563eb; margin: 8px 0;">Запросы, СКД, оптимизация производительности</li>
+      <li style="padding-left: 16px; border-left: 3px solid #2563eb; margin: 8px 0;">HTTP/REST/JSON интеграции</li>
+      <li style="padding-left: 16px; border-left: 3px solid #2563eb; margin: 8px 0;">Работа с PostgreSQL и MS SQL</li>
+      <li style="padding-left: 16px; border-left: 3px solid #2563eb; margin: 8px 0;">Git для 1С</li>
+    </ul>
+  </div>
+
+  <!-- Фриланс -->
+  <div style="margin: 20px 0; padding: 12px 20px; border: 2px dashed #2563eb; border-radius: 8px; max-width: 600px;">
+    <p style="margin: 0; font-size: 14px;">
+      🔗 <b>Ищете исполнителя?</b> Ссылки на мои профили на фриланс-площадках — в шапке профиля 👈
+    </p>
+  </div>
+
+  <!-- Хобби -->
+  <div style="margin: 20px 0; max-width: 600px;">
+    <h4 style="margin: 0 0 12px; font-size: 16px;">🎯 Хобби и интересы</h4>
+    <p style="margin: 8px 0; font-size: 14px; line-height: 1.6;">
+      • Участвую в опенсорс-проектах по 1С<br/>
+      • Люблю решать сложные технические задачи<br/>
+      • В свободное время играю в <a href="https://www.pleasedontblockchess.com/member/thenabiulla" target="_blank" rel="noopener">Шахматы♚</a> и <a href="https://www.leagueofgraphs.com/summoner/ru/Nabiulla-RU1" target="_blank" rel="noopener">League of Legends🎮</a>
+    </p>
+  </div>
+
+  <!-- Контакты -->
+  <div style="margin: 24px 0; padding: 16px; background: #f6f8fa; border-radius: 8px; max-width: 600px;">
+    <h4 style="margin: 0 0 12px; font-size: 16px;">📬 Связаться со мной</h4>
+    <p style="margin: 4px 0; font-size: 14px;">✉️ Email: snm.supreme@yandex.ru</p>
+    <p style="margin: 4px 0; font-size: 14px;">✉️ Telegram, Max: Ссылки на чаты ниже, меня можно найти в любом из них👇</p>
+  </div>
 </div>
 
----
-
+<hr/>
 <div align="center">
-  <br>
-  <h3>🚀 Мои проекты / My Projects</h3>
-  <table>
+  <h3>Мои проекты (Списки репозиториев)</h3>
+  <table align="center">
     <tr>
-      <td align="center" width="50%">
-        <a href="https://github.com/stars/SalavatovNabiulla/lists/1c" target="_blank">
-          <img src="https://img.shields.io/badge/1C_Enterprise-FFB300?style=for-the-badge&logo=github&logoColor=white" alt="1C Projects" width="200"/>
+      <td align="center" valign="top" style="padding: 0 12px;">
+        <a href="https://github.com/stars/SalavatovNabiulla/lists/1c" target="_blank" rel="noopener">
+          <img src="1c_logo.png" width="64" height="64" alt="1С" style="display: block;"/>
         </a>
-        <br><sup>Коллекция репозиториев и наработок по 1С</sup>
+        <h4 style="font-size: 14px;">1C</h4>
       </td>
-      <td align="center" width="50%">
-        <a href="https://github.com/stars/SalavatovNabiulla/lists/python" target="_blank">
-          <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Projects" width="200"/>
+      <td align="center" valign="top" style="padding: 0 12px;">
+        <a href="https://github.com/stars/SalavatovNabiulla/lists/python" target="_blank" rel="noopener">
+          <img src="python_logo.png" width="64" height="64" alt="Python" style="display: block;"/>
         </a>
-        <br><sup>Скрипты, автоматизация и утилиты на Python</sup>
+        <h4 style="font-size: 14px;">Python</h4>
       </td>
     </tr>
-  </table>
-
-  <br><br>
-  <h3>💬 Сообщество / Community</h3>
-  <p>Вступайте в открытый чат по 1С-разработке! Общаемся, делимся опытом и полезными материалами.</p>
-  <p><i>Join our open 1C Dev Chat! We share thoughts, code, and useful materials.</i></p>
-  
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <a href="https://t.me/grokking_1c" target="_blank">
-          <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Chat" width="180"/>
-        </a>
-      </td>
-      <td align="center" width="50%">
-        <a href="https://max.ru/join/zXC-KwzTTnPf4s6FXZjvCHvbA7IUYFZ1b2DV2xUgFrs" target="_blank">
-          <img src="https://img.shields.io/badge/Max-000000?style=for-the-badge&logo=github&logoColor=white" alt="Max Chat" width="180"/>
-        </a>
-      </td>
-    </tr>
-  </table>
-  <br>
+  </table> 
 </div>
+
+<hr/>
+<div align="center">
+  <h3>Вступайте в открытый чат по 1С Разработке</h3>
+  <table align="center">
+    <tr>
+      <td align="center" valign="top" style="padding: 0 12px;">
+        <a href="https://t.me/grokking_1c" target="_blank" rel="noopener">
+          <img src="telegram_logo.png" width="64" height="64" alt="Telegram" style="display: block;"/>
+        </a>
+        <h4 style="font-size: 14px;">Telegram</h4>
+      </td>
+      <td align="center" valign="top" style="padding: 0 12px;">
+        <a href="https://max.ru/join/zXC-KwzTTnPf4s6FXZjvCHvbA7IUYFZ1b2DV2xUgFrs" target="_blank" rel="noopener">
+          <img src="max_logo.png" width="64" height="64" alt="Max" style="display: block;">
+        </a>
+        <h4 style="margin: 6px 0 0; font-size: 14px;">Max</h4>
+      </td>
+    </tr>
+  </table> 
+</div>
+<div align="center">
+  <b><i>Общаемся, делимся мыслями, разработками и полезными материалами!</i></b>
+</div>
+
+
