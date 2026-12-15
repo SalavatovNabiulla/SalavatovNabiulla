@@ -15,11 +15,15 @@
 ### 📞 Прямая связь и профили / Direct Contact & Profiles
 <div align="center">
 
-  ✉️ **Email:** [snm.supreme@yandex.ru](mailto:snm.supreme@yandex.ru)  
-  💼 **LinkedIn:** [linkedin.com/in/thenabiulla](https://www.linkedin.com/in/thenabiulla)  
-  📄 **HH.ru (Резюме / Resume):** [hh.ru/resume/f535e4b3ff08e88f6b0039ed1f68774a4c6f6e](https://hh.ru/resume/f535e4b3ff08e88f6b0039ed1f68774a4c6f6e)  
-  📘 **Facebook:** [facebook.com/profile.php?id=61597575751943](https://www.facebook.com/profile.php?id=61597575751943)  
-  📸 **Instagram:** [instagram.com/salavatovnabiulla](https://www.instagram.com/salavatovnabiulla)
+  [![Email](https://img.shields.io/badge/✉️_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:snm.supreme@yandex.ru)
+  
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thenabiulla)
+  
+  [![HH.ru](https://img.shields.io/badge/HH.ru-Red?style=for-the-badge&logo=github&logoColor=white)](https://hh.ru/resume/f535e4b3ff08e88f6b0039ed1f68774a4c6f6e)
+  
+  [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61597575751943)
+  
+  [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/salavatovnabiulla)
 
 </div>
 
