@@ -2,8 +2,8 @@
   <h1>👋 Привет, я Набиюлла / Hi, I'm Nabiulla</h1>
   <p><b>Software Developer</b> | 5+ лет коммерческой разработки / 5+ years of commercial development</p>
   <p>
-    <i>Специализируюсь на автоматизации бизнес-процессов и финансовых систем: от небольших доработок до сложных интеграций.</i><br>
-    <i>Specializing in business process automation and financial systems: from minor tweaks to complex system integrations.</i>
+    <i>Специализируюсь на автоматизации бизнес-процессов и финансовых систем: от небольших доработок до построения полноценных систем с нуля.</i><br>
+    <i>Specializing in business process automation and financial systems: from minor tweaks to building complete systems from scratch.</i>
   </p>
   <br>
   
