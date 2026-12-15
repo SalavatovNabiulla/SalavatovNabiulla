@@ -5,8 +5,6 @@
     <i>Always open to communication, new projects, and knowledge sharing.</i>
   </p>
   <br>
-  
-  <!-- Back to Main Profile -->
   <a href="./README.md">
     <img src="https://img.shields.io/badge/⬅️_На_главную_/_Back_to_Main-gray?style=for-the-badge" alt="Back to Main Profile"/>
   </a>
@@ -23,6 +21,17 @@
   📘 **Facebook:** [facebook.com/profile.php?id=61597575751943](https://www.facebook.com/profile.php?id=61597575751943)  
   📸 **Instagram:** [instagram.com/salavatovnabiulla](https://www.instagram.com/salavatovnabiulla)
 
+</div>
+
+---
+
+### 💻 Профессиональные платформы / Professional Platforms
+<div align="center">
+  <p>
+    🧩 <a href="https://infostart.ru/profile/1662204/" target="_blank"><b>Infostart</b></a> (Мои публикации и OpenSource решения по 1С / My 1C publications & OpenSource)  
+    ⚔️ <a href="https://www.codewars.com/users/TheNabiulla" target="_blank"><b>CodeWars</b></a> (Алгоритмические задачи / Algorithmic challenges)  
+    💻 <a href="https://github.com/SalavatovNabiulla" target="_blank"><b>GitHub</b></a> (Мои проекты и утилиты / My projects and utilities)
+  </p>
 </div>
 
 ---
@@ -48,15 +57,5 @@
   <p style="max-width: 500px; margin-top: 16px;">
     <b>Общаемся, делимся мыслями, разработками и полезными материалами!</b><br>
     <i>We communicate, share thoughts, developments, and useful materials!</i>
-  </p>
-</div>
-
----
-
-### 🔗 Другие интересы / Other Interests
-<div align="center">
-  <p>
-    ♟️ <a href="https://www.pleasedontblockchess.com/member/thenabiulla" target="_blank">Шахматы / Chess</a> &nbsp;|&nbsp; 
-    🎮 <a href="https://www.leagueofgraphs.com/summoner/ru/Nabiulla-RU1" target="_blank">League of Legends</a>
   </p>
 </div>
