@@ -1,6 +1,6 @@
 <div align="center">
   <h1>👋 Привет, я Набиюлла / Hi, I'm Nabiulla</h1>
-  <p><b>Software Developer</b> | 8 лет опыта в IT / 8 years in IT</p>
+  <p><b> Программист | Software Developer</b> | 8 лет опыта в IT / 8 years in IT</p>
   <p>
     <i>Специализируюсь на автоматизации бизнес-процессов и финансовых систем: от небольших доработок до построения полноценных систем с нуля.</i><br>
     <i>Specializing in business process automation and financial systems: from minor tweaks to building complete systems from scratch.</i>
