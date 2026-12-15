@@ -5,26 +5,29 @@
 
   <br>
   <h1>👨‍💻 About Me</h1>
-  <p style="max-width: 600px;">
-    I am <b>Nabiulla</b> — a 1C Developer with 2 years of experience in system administration and 5 years of commercial 1C development. I create effective business automation solutions, ranging from minor tweaks to complex system integrations.
-  </p>
 </div>
 
 ---
 
-### 🛠 Key Skills
-- **1C:Enterprise 8.3:** UT, ZUP, BP, KA, ERP, etc.
-- **Development:** Standard Subsystems Library (BSP), managed and ordinary forms, queries, ACS (Data Composition System), performance optimization.
-- **Integrations:** HTTP/REST/JSON, cross-system data exchange.
-- **Tools:** Git for 1C, PostgreSQL, MS SQL.
+I am **Nabiulla**, a 1C Developer with 2 years of experience in system administration and 5 years of commercial 1C development.
 
-### 💼 Freelance & Contracts
-> 🔗 **Looking for a contractor?** Links to my freelance profiles are pinned in my GitHub profile header 👈
+My primary goal is to create effective and scalable business automation solutions. I am equally comfortable handling minor, targeted tweaks and architecting complex cross-system integrations.
+
+Beyond my core work, I actively contribute to 1C open-source projects because I believe in the power of community and knowledge sharing. I enjoy diving into non-standard technical challenges and finding elegant solutions for them.
+
+---
 
 ### 🎯 Hobbies & Interests
-- Contributing to 1C open-source projects.
-- I love solving complex and non-standard technical challenges.
-- In my free time, I play [Chess ♚](https://www.pleasedontblockchess.com/member/thenabiulla) and [League of Legends 🎮](https://www.leagueofgraphs.com/summoner/ru/Nabiulla-RU1).
 
-### 📬 Contact Me
--
+- ♟️ **Chess:** I play regularly to keep my strategic thinking sharp. [My Profile](https://www.pleasedontblockchess.com/member/thenabiulla)
+- 🎮 **League of Legends:** A great way to unwind and connect with friends. [My Stats](https://www.leagueofgraphs.com/summoner/ru/Nabiulla-RU1)
+- 💻 **Open Source:** Contributing to projects aimed at improving the 1C ecosystem.
+
+---
+
+<div align="center">
+  <br>
+  <p><i>💡 My full tech stack and contact information are available on the <a href="./README.md">main profile page</a>.</i></p>
+  <br>
+  <a href="./README.md">⬅️ Back to Main Page</a>
+</div>
