@@ -1,17 +1,11 @@
 <div align="center">
-
-  [![ru](https://img.shields.io/badge/lang-ru-red.svg)](./README.ru.md)
-  [![en](https://img.shields.io/badge/lang-en-blue.svg)](./README.en.md)
-
   <br>
   <h1>👋 Привет, я Набиюлла / Hi, I'm Nabiulla</h1>
   <p><b>1C Developer</b> | 5+ лет коммерческой разработки | 2 года системного администрирования</p>
   <p><i>Создаю эффективные решения для автоматизации бизнеса: от небольших доработок до сложных интеграций.</i></p>
-  
   <br>
-  
-  📄 **[Читать полную информацию обо мне (RU)](./README.ru.md)** | 📄 **[Read full info about me (EN)](./README.en.md)**
-
+    [![ru](https://img.shields.io/badge/lang-ru-red.svg)](./README.ru.md)
+    [![en](https://img.shields.io/badge/lang-en-blue.svg)](./README.en.md)
 </div>
 
 <hr/>
