@@ -16,33 +16,13 @@
 
 ### 🌐 Мои профили на фриланс-площадках / My Freelance Profiles
 
-<div align="center">
-
-  <a href="https://kwork.ru/user/nabiulla1c" target="_blank">
-    <img src="https://img.shields.io/badge/Kwork-00BFA5?style=for-the-badge&logo=star&logoColor=white" alt="Kwork"/>
-  </a>
-  <br><br>
-  
-  <a href="https://1clancer.ru/user.info/userId=90734" target="_blank">
-    <img src="https://img.shields.io/badge/1clancer-FF5722?style=for-the-badge&logo=code&logoColor=white" alt="1clancer"/>
-  </a>
-  <br><br>
-
-  <a href="https://www.freelancer.com/u/NabiullaS" target="_blank">
-    <img src="https://img.shields.io/badge/Freelancer.com-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white" alt="Freelancer.com"/>
-  </a>
-  <br><br>
-
-  <a href="https://www.fiverr.com/thenabiulla" target="_blank">
-    <img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/>
-  </a>
-  <br><br>
-
-  <a href="https://www.guru.com/freelancers/salavatov-nabiulla" target="_blank">
-    <img src="https://img.shields.io/badge/Guru-4B53BC?style=for-the-badge&logo=briefcase&logoColor=white" alt="Guru"/>
-  </a>
-
-</div>
+| Платформа / Platform | Фокус и Валюта / Focus & Currency | Перейти / Link |
+| :--- | :--- | :---: |
+| **Kwork** | 🇷🇺 СНГ: быстрые задачи, готовые решения и доработки (RUB)<br><i>CIS: quick tasks, ready-made solutions & tweaks</i> | [![Открыть](https://img.shields.io/badge/Kwork-00BFA5?style=for-the-badge&logo=star&logoColor=white)](https://kwork.ru/user/nabiulla1c) |
+| **1clancer** | 🇷🇺 СНГ: специализированная биржа исключительно для 1С (RUB)<br><i>CIS: specialized marketplace exclusively for 1C</i> | [![Открыть](https://img.shields.io/badge/1clancer-FF5722?style=for-the-badge&logo=code&logoColor=white)](https://1clancer.ru/user.info/userId=90734) |
+| **Freelancer.com** | 🌍 Глобально: крупные проекты, полная или почасовая занятость (USD/EUR)<br><i>Global: large projects, full-time or hourly work</i> | [![Открыть](https://img.shields.io/badge/Freelancer-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white)](https://www.freelancer.com/u/NabiullaS) |
+| **Fiverr** | 🌍 Глобально: конкретные услуги (гиги) по интеграциям и скриптам (USD)<br><i>Global: specific gigs for integrations & automation scripts</i> | [![Открыть](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/thenabiulla) |
+| **Guru** | 🌍 Глобально: долгосрочные контракты и безопасные сделки (USD)<br><i>Global: long-term contracts and safe deals</i> | [![Открыть](https://img.shields.io/badge/Guru-4B53BC?style=for-the-badge&logo=briefcase&logoColor=white)](https://www.guru.com/freelancers/salavatov-nabiulla) |
 
 ---
 
