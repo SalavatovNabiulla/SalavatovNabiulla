@@ -29,17 +29,6 @@
 
 ---
 
-### 💻 Профессиональные платформы / Professional Platforms
-<div align="center">
-  <p>
-    🧩 <a href="https://infostart.ru/profile/1662204/" target="_blank"><b>Infostart</b></a> (Мои публикации и OpenSource решения по 1С / My 1C publications & OpenSource)  
-    ⚔️ <a href="https://www.codewars.com/users/TheNabiulla" target="_blank"><b>CodeWars</b></a> (Алгоритмические задачи / Algorithmic challenges)  
-    💻 <a href="https://github.com/SalavatovNabiulla" target="_blank"><b>GitHub</b></a> (Мои проекты и утилиты / My projects and utilities)
-  </p>
-</div>
-
----
-
 ### 🤝 Мои сообщества / My Communities
 <div align="center">
   <table align="center">
