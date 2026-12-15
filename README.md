@@ -63,4 +63,31 @@
       </td>
       <td align="center" width="50%">
         <a href="https://github.com/stars/SalavatovNabiulla/lists/python" target="_blank">
-          <img src="https://img.shields.io/badge/Python-377
+          <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Projects" width="200"/>
+        </a>
+        <br><sup>Скрипты, автоматизация и утилиты на Python</sup>
+      </td>
+    </tr>
+  </table>
+
+  <br><br>
+  <h3>💬 Сообщество / Community</h3>
+  <p>Вступайте в открытый чат по 1С-разработке! Общаемся, делимся опытом и полезными материалами.</p>
+  <p><i>Join our open 1C Dev Chat! We share thoughts, code, and useful materials.</i></p>
+  
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <a href="https://t.me/grokking_1c" target="_blank">
+          <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Chat" width="180"/>
+        </a>
+      </td>
+      <td align="center" width="50%">
+        <a href="https://max.ru/join/zXC-KwzTTnPf4s6FXZjvCHvbA7IUYFZ1b2DV2xUgFrs" target="_blank">
+          <img src="https://img.shields.io/badge/Max-000000?style=for-the-badge&logo=github&logoColor=white" alt="Max Chat" width="180"/>
+        </a>
+      </td>
+    </tr>
+  </table>
+  <br>
+</div>
