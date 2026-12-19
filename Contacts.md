@@ -19,9 +19,8 @@
 | **Email** | Для рабочих вопросов, ТЗ и прямых предложений.<br><i>For work inquiries, specs, and direct offers.</i> | [![Email](https://img.shields.io/badge/salavatov.nabiulla@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salavatov.nabiulla@gmail.com) |
 | **LinkedIn** | Мой профессиональный профиль и рекомендации.<br><i>My professional profile and recommendations.</i> | [![LinkedIn](https://img.shields.io/badge/Профиль_/_Profile-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thenabiulla) |
 | **HH.ru** | Моё актуальное резюме для рынка РФ.<br><i>My up-to-date resume for the Russian market.</i> | [![HH.ru](https://img.shields.io/badge/Резюме_/_Resume-D6001C?style=for-the-badge&logo=github&logoColor=white)](https://hh.ru/resume/f535e4b3ff08e88f6b0039ed1f68774a4c6f6e) |
-| **VK** | Личный профиль, IT-сообщества и лайфстайл.<br><i>Personal profile, IT communities, and lifestyle.</i> | [![VK](https://img.shields.io/badge/Профиль_/_Profile-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.ru/thenabiulla) |
-| **Facebook** | Профессиональные апдейты и нетворкинг.<br><i>Professional updates and networking.</i> | [![Facebook](https://img.shields.io/badge/Профиль_/_Profile-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61597575751943) |
-| **Instagram** | Бэкстейдж, хобби и личные интересы.<br><i>Behind the scenes, hobbies, and personal interests.</i> | [![Instagram](https://img.shields.io/badge/Профиль_/_Profile-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/salavatovnabiulla) |
+| **VK** | Для рабочих вопросов, ТЗ и прямых предложений.<br><i>For work inquiries, specs, and direct offers.</i> | [![VK](https://img.shields.io/badge/Профиль_/_Profile-0077FF?style=for-the-badge&logo=vk&logoColor=white)](https://vk.ru/thenabiulla) |
+| **Facebook** | Для рабочих вопросов, ТЗ и прямых предложений.<br><i>For work inquiries, specs, and direct offers.</i> | [![Facebook](https://img.shields.io/badge/Профиль_/_Profile-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61597575751943) |
 
 ---
 
