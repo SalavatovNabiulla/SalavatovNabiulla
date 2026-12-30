@@ -46,8 +46,8 @@
 - 🗄️ **Администрирование:** PostgreSQL, MS SQL, обновление конфигураций, управление правами, СЛК 2/3.
 
 **🌐 Fullstack & Automation**
-- 💻 **Языки / Languages:** Python, Kotlin, JavaScript, TypeScript, Bash.
-- ⚙️ **Технологии / Tech:** React, HTML/CSS, Android SDK, REST API, MVVM/MVC, парсинг, автоматизация.
+- 💻 **Языки / Languages:** Python, JavaScript, TypeScript, Bash.
+- ⚙️ **Технологии / Tech:** VueJS, HTML/CSS REST API, MVVM/MVC, парсинг, автоматизация.
 - 🛠️ **Инфраструктура / Infra:** Windows/Linux серверы, Apache, IIS, VDS, Git, проектирование систем, декомпозиция задач.
 - 👥 **Management:** Управление командой разработки, проектный менеджмент, взаимодействие с заказчиками.
 
